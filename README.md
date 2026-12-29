@@ -6,3 +6,5 @@ This repository holds the built website (the files GitHub Pages serves). It is m
 
 - Accounts and data are saved in the browser on each device. Passwords are stored only as PBKDF2-SHA256 hashes, never as plain text.
 - Gmail scanning arrives when the PayPlan server goes online.
+
+Live at https://arsh-a-shaikh.github.io/
